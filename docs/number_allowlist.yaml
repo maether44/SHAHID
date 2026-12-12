@@ -30,6 +30,10 @@ files:
   report/sections/08_governance.tex:
     2004: "[identifier] year in the name of Organic Law 2004-63"
   report/sections/12_business.tex:
+    120500: "[derived] 120486.23 rounded to nearest 100 TND in prose (BIZ-01)"
+    56000: "[derived] 55951.44 rounded to nearest 1000 TND in prose (BIZ-07)"
+    64500: "[derived] 64534.79 rounded to nearest 100 TND in prose (BIZ-01 minus BIZ-07)"
+    273100: "[derived] 273077.59 rounded to nearest 100 TND in prose (BIZ-01 minus BIZ-07)"
     10000: "[parameter] proposed setup fee, TND per district (docs/BUSINESS_CASE.md section 8)"
     17880: "[derived] proposed 10 TND x 12 months x 149 substations"
     14710.5: "[derived] 17880 - 966.0 (BIZ-04) - 2203.5 (BIZ-09)"

@@ -44,8 +44,9 @@ customers lost power, which needs a crew, or whether only their data stopped, wh
 decision layer for the meters under one distribution transformer. A meter on the transformer's
 low-voltage side still measures the energy of customers whose data stopped, but not that of customers who lost power.
 SHAHID compares this unexplained energy with the consumption expected from the silent customers, decides only when the
-evidence is decisive, and otherwise sends the case to a person with an explanation and a hash-chained log entry. All
-evaluations are simulated on public benchmark networks. With thresholds frozen on one network, it decided 72.3\% of 264
+evidence is decisive, and otherwise sends the case to a person with an explanation and a hash-chained log entry. The
+evaluation inputs and outage events are simulated on public benchmark networks; reported metrics are computed from
+actual pipeline runs on those inputs, not from utility field data. With thresholds frozen on one network, it decided 72.3\% of 264
 events on a held-out network: all 73 outage verdicts were correct and no communication failure was called an outage, but
 only 67.0\% of outages were identified automatically. It breaks when outages start inside a metering interval, theft
 follows the load, or customers are assigned to the wrong transformer. A robust balance that predicts
@@ -83,7 +84,8 @@ does it resolve single-customer faults, which fall below its measured resolution
 stopped, and no longer measures the energy of customers who lost power. If this difference is large compared with the
 uncertainty of the expected consumption, the two causes can be separated; when it is not, the system should say so.
 
-\textbf{Contributions.} All results are simulated.
+\textbf{Contributions.} All performance evaluations use simulated inputs; the reported metrics are computed from
+pipeline runs on those inputs, not observed utility outcomes.
 \begin{enumerate}
 \item A transformer-side energy-balance test with abstention (SHAHID) that, with thresholds frozen on one network,
 called none of 577 communication failures an outage on four networks not used for design. The price is coverage: 0.42
@@ -374,7 +376,8 @@ called communication failures or never detected); and \emph{latency} from onset 
 without coverage. Baselines run on identical observed inputs.
 
 \section{Results and Evaluation}
-All results are simulated.
+The inputs and injected event scenarios are simulated. The metrics below are computed by running the pipeline on
+those inputs; they are not observations from a utility or field deployment.
 
 \begin{table*}[t]
 \caption{Held-Out Urban Network, Test Weeks, Evaluated Once (109 Outages, 155 Communication Failures)}\label{tab:heldout}

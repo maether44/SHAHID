@@ -4,7 +4,8 @@ The first needs a repair crew. The second needs a data fix. SHAHID decides this 
 low-voltage side of the distribution transformer: a meter there still sees the energy of customers whose
 data stopped, and no longer sees the energy of customers who lost power. The method is a fitted
 statistical test with a rule to abstain, not a trained classifier. It never dispatches a crew and never
-disconnects a customer. Every result in this report is SIMULATED on SimBench grids; there is no utility data.
+disconnects a customer. The evaluation inputs and outage events are simulated on SimBench grids; the reported
+performance metrics are computed from actual pipeline runs on those inputs, not from utility field data.
 On two grids kept unused until that single run, the frozen Phase 1 detector kept the false-outage rate at 0.0 and
 the missed-outage rate at 0.0093 or lower, deciding 0.6705 and 0.5265 of the events. Pooled over four grids not
 used for design, it missed 2 of 391 outages and called none of 577 communication failures an outage (simulated

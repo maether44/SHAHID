@@ -52,10 +52,10 @@ customer readings with arrival times. A zone and topology register. A map of met
 hourly readings version 1 misses 0.264 of the outages (P17-07), and one wrong customer in the register can break its safety
 limits (P17-05), so quarter-hour readings and a checked register are firm conditions.
 
-\textbf{Main finding.} In simulation, compute and storage cost very little: one transformer-year is scored in 13.32
-seconds on one laptop process (BUS-04). The recurring cost is operator time. On rural2 rates, policy v1.2 lowers the review cost of
-the district from 120486.23 to 55951.44 TND per year at the legal minimum wage (Table~\ref{tab:review}, BIZ-01, BIZ-07), and it also closes no
-real outage without a person. That is 64534.79 TND a year less than version 1 would cost, and 273077.59 TND less at the high labour rate.
+\textbf{Main finding.} In a timed execution of the pipeline on one simulated transformer-year, scoring took 13.32
+seconds on one laptop process (BUS-04). This is an actual runtime measurement on simulated input. The recurring cost is operator time. On rural2 rates, policy v1.2 lowers the estimated review cost of
+the district from about 120,500 to 56,000 TND per year at the legal minimum wage (Table~\ref{tab:review}, BIZ-01, BIZ-07), and it also closes no
+real outage without a person. That is about 64,500 TND a year less than version 1 would cost, and about 273,100 TND less at the high labour rate.
 
 \textbf{The six cost labels.} Table~\ref{tab:cost} follows the brief and is at cost, before our margin. A range is a low and a high case. Prices are Tunisian and in dinars: the legal minimum wage~\cite{managers2026smig}, salary expectations from a Tunisian
 job board plus employer charges, the local diesel price and hosting plans (sources: \texttt{docs/process/business\_sources.md}). The meter is the exception: its 490.04 TND is a European retail

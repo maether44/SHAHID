@@ -20,9 +20,11 @@
 </div>
 
 > [!IMPORTANT]
-> **Every result in this repository is SIMULATED** on public German benchmark networks (SimBench) with an AC power
-> flow. There is no utility data, no Tunisian data and no deployed system. Every number in the documents is checked
-> against a [claims ledger](docs/CLAIMS_LEDGER.md) by `python -m shahid.check_numbers`.
+> **The outage-detection evaluations use simulated inputs** on public German benchmark networks (SimBench) with an AC
+> power flow and injected events. The reported metrics are computed by actual program runs on those inputs; they are
+> not measurements of utility or field performance. Execution time is measured, while business figures are estimates.
+> There is no utility data, no Tunisian data and no deployed system. Every number in the documents is checked against
+> a [claims ledger](docs/CLAIMS_LEDGER.md) by `python -m shahid.check_numbers`.
 
 ## In one paragraph
 
@@ -265,7 +267,7 @@ simulated event mix (P14-15, P14-16). On fault-free days it still gives 9.3 to 3
 per transformer-year (P14-04), which is why a person approves every outage.
 
 Policy v1.2 closes no real outage automatically on any evaluated table (P11-12) and cuts the operator load
-on rural2 from 9.7992 to 4.5505 items per transformer-day (P11-09). It does not reach the Phase 1 target of
+on rural2 from 9.80 to 4.55 items per transformer-day (P11-09). It does not reach the Phase 1 target of
 1.93; the report says so and shows the trade-off with waiting time.
 
 ### Why physics, not pattern-matching
@@ -320,8 +322,10 @@ lists every known weakness.
 
 ## Real vs. simulated
 
-Every result is **SIMULATED** on public German benchmark networks (SimBench) with an AC power flow. There
-is no utility data, no Tunisian data and no hardware, and nothing runs in real time.
+Detection-performance results are computed by running the implemented pipeline on simulated SimBench inputs and
+injected events. The inputs and event outcomes are simulated; the metrics are actual computations on those cases,
+not observed utility performance. Execution-time measurements are measured on the stated machine, and business
+figures are estimates. There is no utility or Tunisian field data, no deployed hardware, and nothing runs in real time.
 
 Implemented: simulator, detector with abstention, baselines, explanations, hash-chained logs, escalation
 table and a replay console ([ui/README.md](ui/README.md)) that no operator has used yet; the console can also inject a
