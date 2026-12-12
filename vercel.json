@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/web/shahid_demo.html"
+    }
+  ]
+}
