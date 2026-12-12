@@ -25,7 +25,7 @@
 \graphicspath{{figures/}}
 
 % ---- EDIT HERE: the public repository address ----
-\newcommand{\repourl}{https://github.com/Israadaassi1/EnergyMind-id}
+\newcommand{\repourl}{https://github.com/maether44/SHAHID}
 
 \begin{document}
 
@@ -661,18 +661,8 @@ communication failures as outage alarms on the never-used rural network. The pro
 tested meters to show no power and lowers this to 0.011. The detector's false-outage rate of 0.000 is therefore not the
 system's.
 
-\begin{figure*}[t]
-\centering\includegraphics[width=0.86\textwidth,trim=370 100 0 40,clip]{console_queues.png}
-\caption{Operator console on a constructed demonstration day (SIMULATED). A 37-meter feeder outage at 06:15 was decided as
-OUTAGE two intervals later and waits in the approval queue (rule R1). Centre: the transformer reading (grey) against what
-it would show if only data had been lost (dotted). Right: the evidence card with the expected and visible energy, the
-score, decisive because it lies outside the abstention band, the template explanation and the alternative cause.}
-\label{fig:console}
-\end{figure*}
-
 \textbf{Console.} The console runs the detector and policy v1.2 on replayed simulated days and lets an operator approve,
-override or reject each item with a reason; every action enters the operator log. Fig.~\ref{fig:console} shows an outage
-waiting for approval with its evidence. A live mode injects a new fault into a replayed day and recomputes it. The same
+override or reject each item with a reason; every action enters the operator log. A live mode injects a new fault into a replayed day and recomputes it. The same
 stored days, and a library of faults injected this way, also open in an offline web page that needs no installation: a
 reader cuts the power or the data link of part of the network, compares SHAHID's verdict with what was done, and
 re-checks the log's hash chain in the browser. The page copies every verdict from the stored replays and decides nothing.
